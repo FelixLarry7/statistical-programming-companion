@@ -1,0 +1,4 @@
+release,chapter,page,issue,correction,status
+1.0,19,271,Software mapped to the wrong listing,Cite statsmodels 0.15.0 and identify PilotB/src/forecast.py,Incorporated
+1.0,19,273,Exponent lost on text extraction,Label base and exponent separately in PDF and EPUB,Incorporated
+1.0,25,462,Only one block length shown,Include 10 and 12 days alongside 5 and examine single-day influence,Incorporated

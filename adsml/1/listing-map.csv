@@ -1,0 +1,76 @@
+chapter,listing,page,skill,language,path,sha256,input_version,run_from,runtime
+1,1.1,3,Define the unit and target population,Python,Companion/ch01/python/L01_01.py,b0b7510faa974f9fc56577cf5a7b4877b8b136528e527cc57e10070f2ecd698c,First edition 1.0,ch01,Python 3.12.16
+1,1.2,5,Separate risk from treatment benefit,Python,Companion/ch01/python/L01_02.py,c423583a5161181a17664a44246994b15603e0c668ba56eccd18ae20f9e5a18e,First edition 1.0,ch01,Python 3.12.16
+1,1.3,7,Defend a feasible budget rule,Python,Companion/ch01/python/L01_03.py,3b949e540588dd567b08a17fdba17d37b8a4fa192b4e5f2dcb4be09c932324e4,First edition 1.0,ch01,Python 3.12.16
+2,2.1,14,Diagnose selection into a study,Python,Companion/ch02/python/L02_01.py,283218947c0f17d23475c7ac10257a848a44e9c9fad52a31694446a90b996ccf,First edition 1.0,ch02,Python 3.12.16
+2,2.2,17,Restrict linkage to permitted fields,Python,Companion/ch02/python/L02_02.py,37caf5c4e911150d1ad6a381674b0d622bae3680f06e7d0f8c9239db78dcd67a,First edition 1.0,ch02,Python 3.12.16
+2,2.3,19,Bound an unsupported claim,Python,Companion/ch02/python/L02_03.py,b31787691ac876fff108b241a5eeb279e3e274b8430fa6f3ee347b6fc16e922b,First edition 1.0,ch02,Python 3.12.16
+3,3.1,27,Identify a run unambiguously,Python,Companion/ch03/python/L03_01.py,44c0a23f63b00cc2bdbef44264751687ff5418910a6bd92fea47f4a0f406342e,First edition 1.0,ch03,Python 3.12.16
+3,3.2,29,Rebuild a clean workflow,Python,Companion/ch03/python/L03_02.py,64d07ac9ff88c28577db19961cf353165692c45484d2291249473041a7abdb56,First edition 1.0,ch03,Python 3.12.16
+3,3.3,31,Classify a failed comparison,Python,Companion/ch03/python/L03_03.py,37f5dc8e2fa42dabc9a3483d101b7ef5aa7c7496f7b097fd73b6594053b30f16,First edition 1.0,ch03,Python 3.12.16
+4,4.1,41,Normalise a repayment ledger,SQL,Companion/ch04/sql/L04_01.sql,98a47a6097fb0cb5e27698916a9ca01920958cde62e93dbfbc8aaf53f70e2992,First edition 1.0,ch04,DuckDB 2.0.1 and PostgreSQL 16.2
+4,4.2,43,Enforce valid relationships,SQL,Companion/ch04/sql/L04_02.sql,2d263aec71311e78a2cbc4708adfe436b64056fdcf80f05baf939c6a175a6357,First edition 1.0,ch04,DuckDB 2.0.1 and PostgreSQL 16.2
+4,4.3,46,Prove a failed load is reversible,SQL,Companion/ch04/sql/L04_03.sql,97666aafed24673a9a1ef15d5d0f80a4d3edfe08b5f2588c9175dbecbf91d9e2,First edition 1.0,ch04,DuckDB 2.0.1 and PostgreSQL 16.2
+5,5.1,53,Predict join expansion,SQL,Companion/ch05/sql/L05_01.sql,8cd0326531fc5c29631f421fd80edf9eeb7131768445862d6c5cdabb3dbbb2fb,First edition 1.0,ch05,DuckDB 2.0.1 and PostgreSQL 16.2
+5,5.2,56,Specify a running balance,SQL,Companion/ch05/sql/L05_02.sql,6c33d2032e6da426f1c3cd051ff3183ff301be1ba4783a14e16fda4b1548fad6,First edition 1.0,ch05,DuckDB 2.0.1 and PostgreSQL 16.2
+5,5.3,60,Test an optimised query,SQL,Companion/ch05/sql/L05_03.sql,4e13358659f015bc430537dfdd0cc4164ede407be48767b805390342b0805e4c,First edition 1.0,ch05,DuckDB 2.0.1 and PostgreSQL 16.2
+6,6.1,67,Select the eligible revision,SQL,Companion/ch06/sql/L06_01.sql,f0ac5b2d3b5503d9346bec9f42c374af3a9e3b9f73bacb6dcecadd466bf2e780,First edition 1.0,ch06,DuckDB 2.0.1 and PostgreSQL 16.2
+6,6.2,70,Prevent look-ahead bias,SQL,Companion/ch06/sql/L06_02.sql,c32043c00d4d9e8ab6fb3b9b034ee58720b6a93ca53100b758074069de80d0c5,First edition 1.0,ch06,DuckDB 2.0.1 and PostgreSQL 16.2
+6,6.3,73,Reconcile two refresh strategies,SQL,Companion/ch06/sql/L06_03.sql,63f4da9540b00e4cdfb0231766b486f32bb3f03d88259d7e89818279f474dd2c,First edition 1.0,ch06,DuckDB 2.0.1 and PostgreSQL 16.2
+7,7.1,81,Specify one analytical cohort,SQL,Companion/ch07/sql/L07_01.sql,afbf3673ea63c564ff2f33177ca4f433d448a044034853410f75c73a259d2ebb,First edition 1.0,ch07,DuckDB 2.0.1 and PostgreSQL 16.2
+7,7.2,84,Reconstruct a sample independently,Python,Companion/ch07/python/L07_02.py,6f3dcd55cc3d3d7c85599a9f1172cbf1f19355d065b7b7ade3f74e9452cbf025,First edition 1.0,ch07,Python 3.12.16
+7,7.3,87,Adjudicate a discrepancy,Python,Companion/ch07/python/L07_03.py,4ab06c0a913f142f50b692c69fe91ffc15944ef6a533fd8c2724b67069062566,First edition 1.0,ch07,Python 3.12.16
+8,8.1,97,Diagnose an influential value,SQL,Companion/ch08/sql/L08_01.sql,1520c985ed22095161171ccc4d260066a87184bb486cadeb38f8db8ae309ce80,First edition 1.0,ch08,DuckDB 2.0.1 and PostgreSQL 16.2
+8,8.2,100,Explain a plausible missingness process,Python,Companion/ch08/python/L08_02.py,ad77d0a01d82126895bf3a35c6c679660afa5e29d3bc1cab9c7e587cc8f1e3dd,First edition 1.0,ch08,Python 3.12.16
+8,8.3,103,Bound the impact of missingness,Python,Companion/ch08/python/L08_03.py,7d4c7bd115db4d9cdd1784c745c86ddd9a4d6e4a76e7125897bb781a6dc6d679,First edition 1.0,ch08,Python 3.12.16
+9,9.1,111,Estimate a weighted proportion,Python,Companion/ch09/python/L09_01.py,75ab54378cc8b02cc4bb08203638ba44974c9c7c753741004ba82465c4807628,First edition 1.0,ch09,Python 3.12.16
+9,9.2,114,Interpret a prespecified contrast,Python,Companion/ch09/python/L09_02.py,99cc43b10e3a3d1885cd4cb19a74437e37ebe9955ff5ecc579a1d04610dfce51,First edition 1.0,ch09,Python 3.12.16
+9,9.3,117,Choose a valid interval procedure,Python,Companion/ch09/python/L09_03.py,1756e1646bba1aebc9b47bec9f898be8c6ba9fa232deb8bcb428f4b465a2df4d,First edition 1.0,ch09,Python 3.12.16
+10,10.1,126,Build a stable transformation,Python,Companion/ch10/python/L10_01.py,b37cfc7f7d7129b75de237214a0adea873a1d341397c50e84497897bb413313a,First edition 1.0,ch10,Python 3.12.16
+10,10.2,128,Construct admissible features,Python,Companion/ch10/python/L10_02.py,42d00d5052063843f5dad7c5b0c9ff4f39a2be7854a47cd6889a27e839931309,First edition 1.0,ch10,Python 3.12.16
+10,10.3,132,Audit a selection pipeline,Python,Companion/ch10/python/L10_03.py,8c106418c159914ae57877c32492144b3c13a876feb9aec6d3f08ea5f2361c78,First edition 1.0,ch10,Python 3.12.16
+11,11.1,141,Fit a defensible yield baseline,Python,Companion/ch11/python/L11_01.py,cf49745d7461ddee844470c7b5e53ae7dbbd34be058573056709816b9fc494a8,First edition 1.0,ch11,Python 3.12.16
+11,11.2,144,Estimate event probabilities,Python,Companion/ch11/python/L11_02.py,e6eb185bf8435e59d27d3cf04e9bfd4a28872586191d831cec6c64a37372bff0,First edition 1.0,ch11,Python 3.12.16
+11,11.3,147,Distinguish rates from counts,Python,Companion/ch11/python/L11_03.py,52a7b01e13c87585e741464ba91cbdbf54074539abd7bffe6a2e87f055fde5b4,First edition 1.0,ch11,Python 3.12.16
+12,12.1,155,Select a defensible split,Python,Companion/ch12/python/L12_01.py,08b2ecc1e265e49b9a56f5a20ed693b5f3cf7d3de06d79fcd6d3fbd8d310eb06,First edition 1.0,ch12,Python 3.12.16
+12,12.2,158,Assess forest stability,Python,Companion/ch12/python/L12_02.py,f40ac8e3888e3e5333bc9049e57230f8085dc8bf7cc4c22ebcb960266f00ad32,First edition 1.0,ch12,Python 3.12.16
+12,12.3,161,Tune boosting without test reuse,Python,Companion/ch12/python/L12_03.py,ab9ca1bb3a9a6d5ead64fe5776387a763e7d711cb49cbafd04f92dfcee2e43f5,First edition 1.0,ch12,Python 3.12.16
+13,13.1,169,Evaluate a margin classifier,Python,Companion/ch13/python/L13_01.py,f065a2c9d311f54236c75c0182562bf9c096afd6ce917b2bbeeb9f0c0c40e626,First edition 1.0,ch13,Python 3.12.16
+13,13.2,172,Diagnose information lost in projection,Python,Companion/ch13/python/L13_02.py,091b21cea5c1e5900d391a3304cd4cae7c9681c5c8cb2e5d3d8b40126ee9b636,First edition 1.0,ch13,Python 3.12.16
+13,13.3,175,Evaluate an unusualness score,Python,Companion/ch13/python/L13_03.py,b848f13bf21050fe4428b32e8fee65c012cfef08f54b96065b14df7933b2ff6f,First edition 1.0,ch13,Python 3.12.16
+14,14.1,182,Choose a defensible evaluation split,Python,Companion/ch14/python/L14_01.py,0a3d9db0cdd9d8a74181dbf4ca2fc520e7a940a62bad7d184a1fbe8d1eedf411,First edition 1.0,ch14,Python 3.12.16
+14,14.2,185,Diagnose unreliable confidence,Python,Companion/ch14/python/L14_02.py,bda6c8af639e879eb0f38e3aae5d831573a6ccab923fd9a7d3d04988fa90cbf1,First edition 1.0,ch14,Python 3.12.16
+14,14.3,188,Defend a threshold under constraints,Python,Companion/ch14/python/L14_03.py,46991906b767c7d9f9332cc206d95e405dc7e82a8cdc70ab9286721ca63d700a,First edition 1.0,ch14,Python 3.12.16
+15,15.1,196,Define a reproducible indicator,SQL,Companion/ch15/sql/L15_01.sql,477bcca2cffbf1579c55008725a09a339d3e223d94642b0240e6b504f4167e7b,First edition 1.0,ch15,DuckDB 2.0.1 and PostgreSQL 16.2
+15,15.2,198,Reconcile a dashboard view,Python,Companion/ch15/python/L15_02.py,495eedb9ab85a8fa9ea44b9a7e9cc65380eae1f499d8bcb2334fc050087d5db3,First edition 1.0,ch15,Python 3.12.16
+15,15.3,201,Specify a response to stale data,Python,Companion/ch15/python/L15_03.py,13fea8150d804c69691bd0d514d82ea65ef676ce4021acc60fedf5b00f842f9c,First edition 1.0,ch15,Python 3.12.16
+16,16.1,208,Recover the approved configuration,Python,Companion/ch16/python/L16_01.py,b63f10cef47553114e3a4a8704112d5c902646a0433121d4501b981aba693e12,First edition 1.0,ch16,Python 3.12.16
+16,16.2,210,Validate a scoring response,Python,Companion/ch16/python/L16_02.py,1f9d8e32420f76b91dbec3a745fc1aff48ee494eb335a8dc94370578c096219f,First edition 1.0,ch16,Python 3.12.16
+16,16.3,213,Demonstrate recovery after failure,Python,Companion/ch16/python/L16_03.py,bd5991a9eb6efdf87776b4c68e42335a2d00496888468235ba9eb8500e88f495,First edition 1.0,ch16,Python 3.12.16
+17,17.1,220,Separate drift from observed error,Python,Companion/ch17/python/L17_01.py,50a96f55b803b1fd137cfa171b57531e2ce234127cca74bc82ac9108f5f9b2a6,First edition 1.0,ch17,Python 3.12.16
+17,17.2,222,Justify a retraining decision,Python,Companion/ch17/python/L17_02.py,cc76dceb049aada78cb1e95d4e56045fe269e326b2c0a2f7163317fab6d26841,First edition 1.0,ch17,Python 3.12.16
+17,17.3,225,Design an impact assessment,Python,Companion/ch17/python/L17_03.py,32056fd652fd96a07b46860e193dea8dc33374c2995ab8430e67abd18e1989e8,First edition 1.0,ch17,Python 3.12.16
+18,18.1,238,"Reconstruct an eligible loan cohort and distinguish first default, early payoff and missing follow-up.",SQL,Companion/PilotA/ch18/sql/L18_01.sql,d180e2b327821b70def074002c5211232d14a2bb3ba79ebd1260c317419df5c8,First edition 1.0,PilotA,DuckDB 2.0.1 and PostgreSQL 16.2
+18,18.2,247,"Compare calibrated forecasts on mature outcomes, quantify uncertainty and diagnose errors by vintage and audit group.",Python,Companion/PilotA/ch18/python/L18_02.py,603bbaef3abfa2f7d078e7b33218d5b01798efe7ecfbca988071929bee9f3e53,First edition 1.0,PilotA,Python 3.12.16
+18,18.3,255,Allocate a fixed review budget and identify the assumptions under which leaving slots unused is preferable.,Python,Companion/PilotA/ch18/python/L18_03.py,cdcaf5c8c55aa17f579bcac407e5483890275af491bcc2d2857ead8804fb6b63,First edition 1.0,PilotA,Python 3.12.16
+19,19.1,268,"Reconstruct weekly merchandise sales and distinguish a cancellation, an inactive product and a missing extract.",SQL,Companion/PilotB/ch19/sql/L19_01.sql,b7b36680cbdcec9a1e2717e7354941316b343714c66a39369c43e93b2b39b4e6,First edition 1.0,PilotB,DuckDB 2.0.1 and PostgreSQL 16.2
+19,19.2,278,"Backtest seven-day forecasts without using future sales. Evaluate quantile losses, coverage and interval width by sales frequency.",Python,Companion/PilotB/ch19/python/L19_02.py,d81076f230fcedcffc409d5c742dd3f8489092e2e5469e0a3df25065ce79e634,First edition 1.0,PilotB,Python 3.12.16
+19,19.3,284,"Reconcile stock movements, compare service with cost and identify when a change in shortage cost reverses a decision.",Python,Companion/PilotB/ch19/python/L19_03.py,202d76e2dd7ba7b43de342beb55cea1cde573bfa9aaeea9258a9826c0f587bf7,First edition 1.0,PilotB,Python 3.12.16
+20,20.1,297,Recover a valid churn cohort,SQL,Companion/ch20/sql/L20_01.sql,4260456cc8c68bd2aba0e4faeb2cc65c5fed7376c35a9f230fbbd8d7f4ccaafd,First edition 1.0,ch20,DuckDB 2.0.1 and PostgreSQL 16.2
+20,20.2,305,Compare fixed-budget rankings,Python,Companion/ch20/python/L20_02.py,200a300397be4070187305a1759a1537d0b5433ef657334aa20fc8da60c7021d,First edition 1.0,ch20,Python 3.12.16
+20,20.3,314,Evaluate an offer experiment,Python,Companion/ch20/python/L20_03.py,2e504da34485928456ec5d87a98264784f709b274983c5c44786508d1f74fb21,First edition 1.0,ch20,Python 3.12.16
+21,21.1,327,Construct comparable maize yields,SQL,Companion/ch21/sql/L21_01.sql,f8bdc8737636f8ee6103f1b6c8c3d1e1b981ee343febb955a610fdc0bbbcca9e,First edition 1.0,ch21,DuckDB 2.0.1 and PostgreSQL 16.2
+21,21.2,337,Assess geographic transfer,Python,Companion/ch21/python/L21_02.py,72266515020e26c58c38e9ba44e6aee4f5333a350208e9cf2741f22b2e39d118,First edition 1.0,ch21,Python 3.12.16
+21,21.3,345,Allocate verification visits,Python,Companion/ch21/python/L21_03.py,d86a642861e0399091f7df7b290b8e645e686542eb47c2fda601b92078d0670c,First edition 1.0,ch21,Python 3.12.16
+22,22.1,356,Recover an as-issued series,SQL,Companion/ch22/sql/L22_01.sql,b44e195e7654b371903d4c68fcf486e15e56bf78eb0803ee4b04705642d55d3f,First edition 1.0,ch22,DuckDB 2.0.1 and PostgreSQL 16.2
+22,22.2,365,Estimate exceedance risk,Python,Companion/ch22/python/L22_02.py,2121ba02799f6fdba231eb9f7067926ffb3bb0d0fc40cd11ec2c90d6023dbbdc,First edition 1.0,ch22,Python 3.12.16
+22,22.3,374,Set an aggregate review policy,Python,Companion/ch22/python/L22_03.py,672e1a43e9bdea4d38f0bede60fbf934b2a6bef98afdaaa283437a9ce79507a6,First edition 1.0,ch22,Python 3.12.16
+23,23.1,387,Build real consumption per equivalent adult,SQL,Companion/ch23/sql/L23_01.sql,e2a24feca7fc981d83e34ad21bfe1de5fc31395419b71e835832671725f673fd,First edition 1.0,ch23,DuckDB 2.0.1 and PostgreSQL 16.2
+23,23.2,396,Measure targeting errors,Python,Companion/ch23/python/L23_02.py,a8e3720852d181ddc93f0545e1e7cb683866c32b2802dc5311937948fe7ef727,First edition 1.0,ch23,Python 3.12.16
+23,23.3,404,Compare affordable outreach plans,Python,Companion/ch23/python/L23_03.py,44e8eb871abaa58eb39c2b0d8c71510ba68973e2c5b0af3b27747962e74056a4,First edition 1.0,ch23,Python 3.12.16
+24,24.1,418,Define timely closure,SQL,Companion/ch24/sql/L24_01.sql,c3842fb5ee7ad37bf10cfb062497bfe8add454a31ab4361b5794dce9b03de93a,First edition 1.0,ch24,DuckDB 2.0.1 and PostgreSQL 16.2
+24,24.2,423,Separate volume and mix effects,Python,Companion/ch24/python/L24_02.py,c55e9e6513636945ae10c4f5804e2befa22b58f8beac63b898263319246d6da2,First edition 1.0,ch24,Python 3.12.16
+24,24.3,434,Audit a management dashboard,Python,Companion/ch24/python/L24_03.py,35718ce263466240f9a03d8c8e29adda1d51cd06d77f876ce70dc3b88ff0a0ed,First edition 1.0,ch24,Python 3.12.16
+25,25.1,447,Rebuild an admissible history,SQL,Companion/ch25/sql/L25_01.sql,7f36ab5ea0360352f9d99a527165467709a06ffd9632717e37f0cb13905f259c,First edition 1.0,ch25,DuckDB 2.0.1 and PostgreSQL 16.2
+25,25.2,460,Evaluate a scarce review slot,Python,Companion/ch25/python/L25_02.py,43f2684230474308a778c021258fd984d8a50f82bb8864795cf1df8d6b77e9b7,First edition 1.0,ch25,Python 3.12.16
+25,25.3,464,Defend an alert ordering,Python,Companion/ch25/python/L25_03.py,a4e329f11049ea8dccd2087eb37237c55a05391f83082ca4803e8626ac9fb1cf,First edition 1.0,ch25,Python 3.12.16

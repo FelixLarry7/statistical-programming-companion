@@ -1,0 +1,31 @@
+APPLIED DATA SCIENCE AND MACHINE LEARNING
+End-to-End Projects Using Python, SQL, and Modern Analytics
+First edition • Reader companion release 1.0 • MetricScholar Press
+© 2026 Felix Larry Essilfie, PhD
+
+Personal study, teaching and reproducibility
+
+The first-party teaching code, synthetic examples and guidance are available free of charge for personal study, classroom use and reproducibility. Other redistribution and commercial use are reserved to MetricScholar Press and the respective rights holders. Direct readers to this edition's official landing page. These terms do not limit your separate rights in third-party materials.
+
+Data sources
+
+The following UCI materials retain Creative Commons Attribution 4.0 International terms. Keep credit, source links and modification notices with reused material. The data providers do not endorse the textbook. The licence is at https://creativecommons.org/licenses/by/4.0/
+
+• Chapter 18 — Yeh, I. (2009). Default of Credit Card Clients [Data set]. UCI Machine Learning Repository. https://doi.org/10.24432/C55S3H
+  The distributed table contains grouped counts by profile, outcome and partition from Taiwan's 2005 records. Identifiers and the original workbook are omitted. See PilotA/docs/card_provenance.md.
+• Chapter 19 — Chen, D. (2012). Online Retail II [Data set]. UCI Machine Learning Repository. https://doi.org/10.24432/C5CG6D
+  The daily UK ledger covers December 2009 to December 2011. It omits identifiers and descriptions, reconciles overlapping sheets, classifies lines and aggregates by date and code. See PilotB/docs/sales.md and PilotB/data/source.json.
+• Chapter 20 — Iranian Churn [Data set]. (2020). UCI Machine Learning Repository. https://doi.org/10.24432/C5JW3Z
+  The UCI source archive is unchanged. Derived calculations regroup, split and score profiles. No permission for contact is provided. See ch20/README.md.
+
+EmpiricalLab and ObservedLab include numerical extracts from the US Department of Agriculture, National Agricultural Statistics Service, the US Department of Transportation and the Federal Trade Commission. The two Sources.md files identify the tables, dates, units, transformations and attribution requirements. Numerical observations are separate from agency text and artwork. RAND visit counts and Engel's 1857 food-expenditure data derive from public-domain distributions documented by statsmodels. Publisher restrictions do not extend to these underlying public materials.
+
+FieldEvidence uses four numerical records transcribed from two published tables. No articles, study participant files or images are distributed.
+• Asuming, P. O., Kim, H. B., & Sim, A. (2024). Selection and behavioral responses of health insurance subsidies in the long run. Health Economics, Table 2A. https://doi.org/10.1002/hec.4797
+• Ascarza, E., Iyengar, R., & Schleicher, M. (2016). The perils of proactive churn prevention using plan recommendations. Journal of Marketing Research, Table 3. https://doi.org/10.1509/jmr.13.0483
+
+Code and fonts
+
+The Python dependencies are identified by version and wheel checksum in Companion/requirements.lock. Obtain them separately under their respective terms. No software distribution wheels or standalone database binaries are supplied. DINish and Raleway files used by the Chapter 19 dashboard retain the SIL Open Font License 1.1 and the copyright notices included in PilotB/app/fonts/dinish-OFL.txt and raleway-OFL.txt.
+
+Use these examples with the supplied teaching inputs. They do not authorise production deployment or decisions about individuals. Do not insert confidential data, usernames or access tokens.

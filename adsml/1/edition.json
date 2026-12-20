@@ -1,0 +1,20 @@
+{
+  "title": "Applied Data Science and Machine Learning",
+  "subtitle": "End-to-End Projects Using Python, SQL, and Modern Analytics",
+  "author": "Felix Larry Essilfie, PhD",
+  "publisher": "MetricScholar Press",
+  "edition": 1,
+  "companion": "1.0",
+  "verified": "2026-12-20",
+  "platform": "Linux x86-64",
+  "python": "3.12.16",
+  "duckdb": "2.0.1",
+  "postgresql": "16.2",
+  "pinned_packages": 116,
+  "chapters": 25,
+  "listings": 75,
+  "checked_csv": 91,
+  "licence": "rights.txt",
+  "archive": "ADSML-First-Edition.zip",
+  "doi": null
+}
